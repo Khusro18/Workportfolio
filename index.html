@@ -1,0 +1,1476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khusro Taj Khan · Head of Email Marketing & B2B Growth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', -apple-system, system-ui, sans-serif;
+      background: #f0f4f8;
+      color: #0f172a;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 200;
+      height: 68px;
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+    }
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .nav-logo {
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      color: #0f172a;
+    }
+    .nav-logo span {
+      color: #2563eb;
+    }
+    .nav-links {
+      display: flex;
+      gap: 4px;
+      align-items: center;
+    }
+    .nav-links a {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: #64748b;
+      padding: 8px 16px;
+      border-radius: 24px;
+      transition: all .2s;
+    }
+    .nav-links a:hover {
+      color: #2563eb;
+      background: rgba(37, 99, 235, 0.06);
+    }
+    .nav-cta {
+      background: #0f172a !important;
+      color: #fff !important;
+      padding: 8px 22px !important;
+      border-radius: 24px !important;
+      font-weight: 600 !important;
+      font-size: .8rem !important;
+      transition: all .2s !important;
+    }
+    .nav-cta:hover {
+      background: #2563eb !important;
+      transform: scale(1.02);
+    }
+
+    /* HERO */
+    .hero {
+      padding: 130px 0 50px;
+      background: linear-gradient(160deg, #f0f4f8 0%, #e2e8f0 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -20%;
+      right: -10%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.06), transparent 70%);
+      pointer-events: none;
+      border-radius: 50%;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -20%;
+      left: -10%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.04), transparent 70%);
+      pointer-events: none;
+      border-radius: 50%;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: start;
+    }
+    .hero-left {}
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(37, 99, 235, 0.08);
+      border: 1px solid rgba(37, 99, 235, 0.06);
+      color: #2563eb;
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 5px 16px;
+      border-radius: 30px;
+      margin-bottom: 16px;
+    }
+    .hero-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #2563eb;
+      animation: breathe 2.2s ease-in-out infinite;
+    }
+    @keyframes breathe {
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      50% {
+        opacity: .3;
+        transform: scale(.7);
+      }
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -2px;
+      color: #0f172a;
+      margin-bottom: 16px;
+    }
+    .hero h1 .accent {
+      color: #2563eb;
+    }
+    .hero p {
+      font-size: 1rem;
+      color: #475569;
+      line-height: 1.7;
+      max-width: 500px;
+      margin-bottom: 10px;
+    }
+    .hero p:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .hero-right {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      justify-content: space-between;
+      height: 100%;
+      padding-top: 2px;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .stat-card {
+      background: rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      border-radius: 14px;
+      padding: 18px 20px;
+      transition: all .3s;
+      overflow: hidden;
+    }
+    .stat-card:hover {
+      background: rgba(255, 255, 255, 0.5);
+      border-color: rgba(37, 99, 235, 0.15);
+      transform: translateY(-2px);
+    }
+    .stat-number {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #2563eb;
+      letter-spacing: -1.5px;
+      line-height: 1;
+      margin-bottom: 3px;
+      display: inline-block;
+    }
+    /* Animation for stat numbers */
+    .stat-number.animate {
+      animation: countUp 0.8s ease forwards;
+    }
+    @keyframes countUp {
+      0% {
+        opacity: 0.2;
+        transform: scale(0.8);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+    .stat-label {
+      font-size: .8rem;
+      font-weight: 600;
+      color: #1e293b;
+      margin-bottom: 1px;
+    }
+    .stat-sub {
+      font-size: .65rem;
+      color: #94a3b8;
+    }
+
+    /* Hero Tags - moved to right side between stats and buttons */
+    .hero-tags-right {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 8px 0 4px;
+    }
+    .hero-tags-right span {
+      background: rgba(255, 255, 255, 0.5);
+      backdrop-filter: blur(4px);
+      padding: 4px 14px;
+      border-radius: 20px;
+      font-size: .7rem;
+      font-weight: 500;
+      color: #1e293b;
+      border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+    .btn-primary {
+      background: #0f172a;
+      color: #fff;
+      padding: 12px 26px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: .88rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: all .2s;
+      border: 2px solid #0f172a;
+      text-decoration: none;
+    }
+    .btn-primary:hover {
+      background: #2563eb;
+      border-color: #2563eb;
+      transform: translateY(-2px);
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.5);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #0f172a;
+      padding: 12px 26px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: .88rem;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: all .2s;
+      text-decoration: none;
+    }
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.8);
+      transform: translateY(-2px);
+    }
+
+    /* ABOUT */
+    .about-section {
+      padding: 48px 0 40px;
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 40px;
+      align-items: start;
+      background: rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(12px);
+      border-radius: 18px;
+      padding: 32px 36px;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+    }
+    .about-text h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+    .about-text .philosophy {
+      font-size: .9rem;
+      font-weight: 500;
+      color: #2563eb;
+      font-style: italic;
+      margin-bottom: 8px;
+    }
+    .about-text p {
+      font-size: .88rem;
+      color: #475569;
+      line-height: 1.7;
+    }
+    .about-quote {
+      background: rgba(37, 99, 235, 0.04);
+      border-left: 3px solid #2563eb;
+      padding: 14px 18px;
+      border-radius: 6px;
+    }
+    .about-quote .q-icon {
+      font-size: 1.4rem;
+      opacity: 0.3;
+      margin-bottom: 2px;
+    }
+    .about-quote p {
+      font-size: .85rem;
+      color: #334155;
+      font-style: italic;
+      line-height: 1.6;
+    }
+
+    /* SHARED */
+    section {
+      padding: 56px 0;
+    }
+    .section-eyebrow {
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: #2563eb;
+      margin-bottom: 8px;
+    }
+    .section-title {
+      font-size: clamp(1.6rem, 2.2vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -1px;
+      color: #0f172a;
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+    .section-desc {
+      font-size: .95rem;
+      color: #64748b;
+      max-width: 100%;
+      line-height: 1.65;
+      margin-bottom: 32px;
+    }
+
+    /* BUSINESS IMPACT CARDS */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.45);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      border-radius: 16px;
+      padding: 24px 22px;
+      transition: all .3s ease;
+      position: relative;
+    }
+    .glass-card::before {
+      content: '';
+      position: absolute;
+      top: -1px;
+      left: 20%;
+      right: 20%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #2563eb, transparent);
+      border-radius: 0 0 4px 4px;
+      opacity: 0;
+      transform: scaleX(0);
+      transition: all .4s ease;
+    }
+    .glass-card:hover::before {
+      opacity: 1;
+      transform: scaleX(1);
+      left: 10%;
+      right: 10%;
+    }
+    .glass-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(37, 99, 235, 0.12);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.03);
+      background: rgba(255, 255, 255, 0.6);
+    }
+    .glass-card .icon {
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+    }
+    .glass-card .card-tag {
+      display: inline-block;
+      font-size: .55rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+      color: #2563eb;
+      background: rgba(37, 99, 235, 0.06);
+      padding: 1px 10px;
+      border-radius: 12px;
+      margin-bottom: 6px;
+    }
+    .glass-card .card-industry {
+      font-size: .7rem;
+      color: #94a3b8;
+      margin-bottom: 6px;
+      opacity: 0.4;
+    }
+    .glass-card h3 {
+      font-size: .95rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 4px;
+      line-height: 1.3;
+    }
+    .glass-card p {
+      font-size: .82rem;
+      color: #475569;
+      line-height: 1.6;
+      margin-bottom: 6px;
+    }
+    .glass-card .outcome {
+      background: rgba(248, 250, 252, 0.4);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: .78rem;
+      border-left: 2px solid #2563eb;
+      color: #475569;
+      margin-top: 6px;
+    }
+    .glass-card .outcome strong {
+      color: #0f172a;
+    }
+    .glass-card .outcome .highlight {
+      color: #2563eb;
+      font-weight: 700;
+    }
+
+    /* NUMBERS BAR */
+    .numbers-bar {
+      background: #0f172a;
+      padding: 36px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.04);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    }
+    .numbers-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .number-item {
+      background: rgba(15, 23, 42, 0.5);
+      padding: 20px 14px;
+      text-align: center;
+      transition: background .2s;
+    }
+    .number-item:hover {
+      background: rgba(37, 99, 235, 0.06);
+    }
+    .number-big {
+      font-size: 2rem;
+      font-weight: 800;
+      color: #60a5fa;
+      letter-spacing: -2px;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .number-label {
+      font-size: .75rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 2px;
+    }
+    .number-sub {
+      font-size: .62rem;
+      color: rgba(255, 255, 255, 0.3);
+    }
+
+    /* CAREER */
+    .timeline {
+      position: relative;
+      padding-left: 0;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 188px;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background: #E5E7EB;
+    }
+    .tl-item {
+      display: grid;
+      grid-template-columns: 190px 1fr;
+      position: relative;
+      padding-bottom: 44px;
+    }
+    .tl-item:last-child {
+      padding-bottom: 0;
+    }
+    .tl-left {
+      padding-right: 32px;
+      text-align: right;
+      padding-top: 2px;
+    }
+    .tl-dot {
+      position: absolute;
+      left: 183px;
+      top: 6px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 2px solid #E5E7EB;
+      transition: all .4s ease;
+      z-index: 2;
+    }
+    .tl-dot.active {
+      background: #2563eb;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.1);
+      transform: scale(1.1);
+    }
+    .tl-date {
+      font-size: .7rem;
+      font-weight: 700;
+      color: #2563eb;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      margin-bottom: 3px;
+    }
+    .tl-company {
+      font-size: .74rem;
+      color: #94a3b8;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+    .tl-right {
+      padding-left: 40px;
+    }
+    .tl-role {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+    .tl-body {
+      font-size: .85rem;
+      color: #6B7280;
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+    .tl-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tl-chip {
+      font-size: .68rem;
+      font-weight: 600;
+      color: #0f172a;
+      background: #F9FAFB;
+      border: 1px solid #E5E7EB;
+      padding: 3px 10px;
+      border-radius: 20px;
+    }
+    .tl-chip.highlight {
+      background: #ECFEFF;
+      border-color: rgba(8, 145, 178, 0.2);
+      color: #0E7490;
+    }
+
+    /* TOOLS */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .tool-block {
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(203, 213, 225, 0.3);
+      border-radius: 14px;
+      padding: 22px 20px;
+      transition: all .3s ease;
+      position: relative;
+    }
+    .tool-block::before {
+      content: '';
+      position: absolute;
+      top: -1px;
+      left: 15%;
+      right: 15%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #2563eb, transparent);
+      border-radius: 0 0 4px 4px;
+      opacity: 0;
+      transform: scaleX(0);
+      transition: all .4s ease;
+    }
+    .tool-block:hover::before {
+      opacity: 1;
+      transform: scaleX(1);
+      left: 5%;
+      right: 5%;
+    }
+    .tool-block:hover {
+      border-color: rgba(37, 99, 235, 0.12);
+      background: rgba(255, 255, 255, 0.55);
+      transform: translateY(-2px);
+    }
+    .tool-label {
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+    .tool-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .tool-chip {
+      font-size: .75rem;
+      font-weight: 500;
+      color: #1e293b;
+      background: rgba(255, 255, 255, 0.5);
+      border: 1px solid rgba(203, 213, 225, 0.3);
+      padding: 4px 14px;
+      border-radius: 16px;
+      transition: all .2s;
+    }
+    .tool-chip:hover {
+      border-color: #2563eb;
+      color: #2563eb;
+      background: rgba(37, 99, 235, 0.04);
+    }
+
+    /* INDUSTRIES - MODERNIZED */
+    .industry-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .industry-item {
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 12px;
+      padding: 14px 10px;
+      text-align: center;
+      font-size: .85rem;
+      font-weight: 500;
+      color: #1e293b;
+      transition: all .3s ease;
+      position: relative;
+      cursor: default;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .industry-item .ind-icon {
+      font-size: 1.1rem;
+      opacity: 0.7;
+      transition: opacity .3s ease;
+    }
+    .industry-item::before {
+      content: '';
+      position: absolute;
+      inset: -1px;
+      border-radius: 13px;
+      padding: 1.5px;
+      background: linear-gradient(135deg, transparent 40%, #2563eb 70%, transparent 100%);
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      opacity: 0;
+      transition: opacity .5s ease;
+    }
+    .industry-item:hover::before {
+      opacity: 1;
+    }
+    .industry-item:hover {
+      border-color: rgba(37, 99, 235, 0.15);
+      background: rgba(255, 255, 255, 0.6);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.06);
+    }
+    .industry-item:hover .ind-icon {
+      opacity: 1;
+    }
+
+    /* CTA */
+    .cta-section {
+      padding: 40px 0 48px;
+      background: rgba(15, 23, 42, 0.02);
+    }
+    .cta-box {
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      border-radius: 18px;
+      padding: 32px 40px;
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto;
+      transition: all .3s;
+    }
+    .cta-box:hover {
+      border-color: rgba(37, 99, 235, 0.06);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.02);
+    }
+    .cta-box .cta-eyebrow {
+      font-size: .6rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: #2563eb;
+      margin-bottom: 6px;
+    }
+    .cta-box h2 {
+      font-size: clamp(1.3rem, 2vw, 1.8rem);
+      font-weight: 800;
+      letter-spacing: -1px;
+      color: #0f172a;
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+    .cta-box p {
+      font-size: .88rem;
+      color: #475569;
+      max-width: 100%;
+      margin: 0 auto 16px;
+      line-height: 1.6;
+    }
+    .cta-buttons {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn-cta-primary {
+      background: #0f172a;
+      color: #fff;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: .82rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all .2s;
+      border: 2px solid #0f172a;
+      text-decoration: none;
+    }
+    .btn-cta-primary:hover {
+      background: #2563eb;
+      border-color: #2563eb;
+      transform: translateY(-2px);
+    }
+    .btn-cta-linkedin {
+      background: #0a66c2;
+      color: #fff;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: .82rem;
+      border: 2px solid #0a66c2;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all .2s;
+      text-decoration: none;
+    }
+    .btn-cta-linkedin:hover {
+      background: #004182;
+      border-color: #004182;
+      transform: translateY(-2px);
+    }
+    .btn-cta-linkedin svg {
+      flex-shrink: 0;
+    }
+
+    /* FOOTER */
+    footer {
+      background: rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(6px);
+      padding: 16px 0;
+      border-top: 1px solid rgba(0, 0, 0, 0.04);
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .footer-name {
+      font-size: .78rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .footer-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .footer-tag {
+      font-size: .65rem;
+      color: #64748b;
+      background: rgba(37, 99, 235, 0.04);
+      padding: 2px 10px;
+      border-radius: 12px;
+    }
+
+    /* REVEAL */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .5s ease, transform .5s ease;
+    }
+    .reveal.in {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 960px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .hero-stats {
+        grid-template-columns: 1fr 1fr;
+      }
+      .card-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .numbers-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .tools-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .industry-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 24px 20px;
+      }
+      .hero-right {
+        height: auto;
+      }
+      .hero-tags-right {
+        justify-content: flex-start;
+      }
+    }
+    @media (max-width: 700px) {
+      .nav-links {
+        display: none;
+      }
+      .hero {
+        padding: 110px 0 40px;
+      }
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+      .hero p {
+        font-size: .9rem;
+      }
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+      .industry-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .tools-grid {
+        grid-template-columns: 1fr;
+      }
+      .numbers-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+      .timeline::before {
+        display: none;
+      }
+      .tl-item {
+        grid-template-columns: 1fr;
+      }
+      .tl-dot {
+        display: none;
+      }
+      .tl-left {
+        text-align: left;
+        padding: 0 0 4px;
+      }
+      .tl-right {
+        padding-left: 0;
+      }
+      section {
+        padding: 40px 0;
+      }
+      .number-item {
+        padding: 14px 10px;
+      }
+      .number-big {
+        font-size: 1.6rem;
+      }
+      .cta-box {
+        padding: 20px 16px;
+      }
+      .cta-box h2 {
+        font-size: 1.2rem;
+      }
+      .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+      .cta-buttons a {
+        width: 100%;
+        justify-content: center;
+      }
+      .footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+      .about-grid {
+        padding: 18px 16px;
+      }
+      .hero-stats {
+        grid-template-columns: 1fr;
+      }
+      .hero-right {
+        height: auto;
+      }
+      .hero-tags-right {
+        justify-content: center;
+      }
+      .hero-buttons {
+        justify-content: center;
+      }
+    }
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 16px;
+      }
+      .hero h1 {
+        font-size: 1.4rem;
+        letter-spacing: -1px;
+      }
+      .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+      }
+      .hero-buttons a {
+        justify-content: center;
+        width: 100%;
+      }
+      .stat-card {
+        padding: 12px 14px;
+      }
+      .stat-number {
+        font-size: 1.4rem;
+      }
+      .industry-grid {
+        grid-template-columns: 1fr;
+      }
+      .numbers-grid {
+        grid-template-columns: 1fr;
+      }
+      .tool-chip {
+        font-size: .68rem;
+        padding: 3px 10px;
+      }
+      .industry-item {
+        padding: 10px 12px;
+        font-size: .8rem;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      @keyframes breathe {
+        0%,
+        100% {
+          opacity: 1;
+        }
+      }
+      .glass-card::before,
+      .tool-block::before {
+        display: none;
+      }
+      .tl-dot.active {
+        transform: none;
+      }
+      .stat-number.animate {
+        animation: none;
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-logo">Khusro Taj <span>Khan</span></div>
+      <div class="nav-links">
+        <a href="#impact">Impact</a>
+        <a href="#career">Career</a>
+        <a href="#tools">Stack</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge"><span class="hero-dot"></span>Head of Email Marketing</div>
+        <h1>Driving <span class="accent">B2B growth</span> through email, SEO &amp; demand generation.</h1>
+        <p>Head of Email Marketing with 10+ years leading digital acquisition for international B2B organizations. Built and scaled marketing operations that support international B2B lead generation and sales.</p>
+        <p>Grew a contact database from 10K to 4M+ verified records. Drove organic traffic from 10K to 100K monthly visits. Executed 75–100 campaigns monthly across 15+ industry verticals.</p>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-stats">
+          <div class="stat-card">
+            <div class="stat-number animate" data-target="4M+">4M+</div>
+            <div class="stat-label">B2B Contacts</div>
+            <div class="stat-sub">Scaled from 10K</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number animate" data-target="10×">10×</div>
+            <div class="stat-label">Organic Growth</div>
+            <div class="stat-sub">10K → 100K visits</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number animate" data-target="50%">50%</div>
+            <div class="stat-label">Email Open Rate</div>
+            <div class="stat-sub">B2B industry avg: 20–25%</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number animate" data-target="75-100">75-100</div>
+            <div class="stat-label">Monthly Campaigns</div>
+            <div class="stat-sub">Across 15+ industries</div>
+          </div>
+        </div>
+
+        <!-- Hero Tags moved here - between stats and buttons -->
+        <div class="hero-tags-right">
+          <span>Email Marketing</span>
+          <span>Demand Generation</span>
+          <span>SEO &amp; AI Search</span>
+          <span>Email Deliverability</span>
+          <span>AI-Assisted Marketing</span>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="https://drive.google.com/file/d/1DkX9esqemeRW3Mm00c64AUGanakirp4y/view?usp=sharing" target="_blank" class="btn-primary" download>Download CV <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+          <a href="#impact" class="btn-secondary">View Results <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <h3>About Me</h3>
+          <div class="philosophy">"Effective marketing combines the right audience, the right message, and measurable outcomes."</div>
+          <p>I approach marketing as a system — connecting email, search, and content into a single engine that fills pipelines. My focus is on building scalable operations that deliver consistent, measurable business results rather than chasing tactics.</p>
+        </div>
+        <div class="about-quote">
+          <div class="q-icon">⚡</div>
+          <p>Data-driven marketing isn't just about numbers — it's about understanding what drives decisions and using that insight to build repeatable growth.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMBERS BAR -->
+  <div class="numbers-bar">
+    <div class="container">
+      <div class="numbers-grid">
+        <div class="number-item reveal"><div class="number-big">10+</div><div class="number-label">Years in B2B</div><div class="number-sub">India · UK · Global</div></div>
+        <div class="number-item reveal"><div class="number-big">15+</div><div class="number-label">Industry Verticals</div><div class="number-sub">Healthcare to Energy</div></div>
+        <div class="number-item reveal"><div class="number-big">2</div><div class="number-label">Countries</div><div class="number-sub">India · UK</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BUSINESS IMPACT -->
+  <section id="impact">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-eyebrow">Results</div>
+        <h2 class="section-title">Business Impact.</h2>
+        <p class="section-desc">Measurable outcomes delivered across B2B marketing operations.</p>
+      </div>
+      <div class="card-grid">
+
+        <div class="glass-card reveal">
+          <div class="icon">📧</div>
+          <div class="card-tag">Email · Database</div>
+          <div class="card-industry">IT · Healthcare · Manufacturing · Banking</div>
+          <h3>4M+ Contact Database</h3>
+          <p>Database limited lead generation capacity. Implemented data acquisition, enrichment, and hygiene protocols.</p>
+          <div class="outcome"><strong>Outcome:</strong> Scaled from 10K to <span class="highlight">4M+ verified contacts</span>, enabling 75–100 targeted campaigns monthly.</div>
+        </div>
+
+        <div class="glass-card reveal">
+          <div class="icon">📈</div>
+          <div class="card-tag">SEO · Growth</div>
+          <div class="card-industry">Market Research · Technology · Energy</div>
+          <h3>10× Organic Traffic Growth</h3>
+          <p>Organic traffic plateaued at 10K monthly visits. Led technical audits, content strategy, and backlink acquisition.</p>
+          <div class="outcome"><strong>Outcome:</strong> Grew to <span class="highlight">100K+ monthly visits</span> within 18 months with improved keyword rankings.</div>
+        </div>
+
+        <div class="glass-card reveal">
+          <div class="icon">📬</div>
+          <div class="card-tag">Deliverability</div>
+          <div class="card-industry">Global B2B · Multiple Sectors</div>
+          <h3>Email Deliverability Framework</h3>
+          <p>Email campaigns frequently landed in spam. Built infrastructure including SPF, DKIM, IP warming, and sender reputation monitoring.</p>
+          <div class="outcome"><strong>Outcome:</strong> Achieved <span class="highlight">50% email open rates</span> and sustainable inbox placement.</div>
+        </div>
+
+        <div class="glass-card reveal">
+          <div class="icon">✦</div>
+          <div class="card-tag">AEO · GEO</div>
+          <div class="card-industry">Technology · Professional Services</div>
+          <h3>AI Search Readiness</h3>
+          <p>Content not optimized for AI-generated search results. Applied AEO and GEO best practices to improve AI search visibility and structured content development.</p>
+          <div class="outcome"><strong>Outcome:</strong> Applied AEO and GEO best practices to improve <span class="highlight">AI search readiness</span> and structured content development.</div>
+        </div>
+
+        <div class="glass-card reveal">
+          <div class="icon">🤖</div>
+          <div class="card-tag">Automation · AI</div>
+          <div class="card-industry">Market Research · SaaS</div>
+          <h3>AI-Assisted Email Production</h3>
+          <p>Email production was manual and time-consuming. Integrated AI-assisted workflows into campaign production and quality assurance.</p>
+          <div class="outcome"><strong>Outcome:</strong> Improved production efficiency while supporting <span class="highlight">75–100 monthly campaigns</span>.</div>
+        </div>
+
+        <div class="glass-card reveal">
+          <div class="icon">🎯</div>
+          <div class="card-tag">Lead Generation</div>
+          <div class="card-industry">Healthcare · IT · Construction · Finance</div>
+          <h3>Multi-Industry Lead Generation</h3>
+          <p>Lead quality and volume inconsistent across sectors. Designed integrated campaigns across email, SEO, LinkedIn, and content.</p>
+          <div class="outcome"><strong>Outcome:</strong> Consistently delivered <span class="highlight">high-quality leads</span> supporting international sales targets.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREER -->
+  <section id="career">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-eyebrow">Career</div>
+        <h2 class="section-title">Career Journey.</h2>
+        <p class="section-desc">Building marketing expertise through consistent growth across B2B organizations.</p>
+      </div>
+
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-left">
+            <div class="tl-dot"></div>
+            <div class="tl-date">Apr 2024 – Now</div>
+            <div class="tl-company">Verified Market Research<br/>&amp; VLMS Global · Pune</div>
+          </div>
+          <div class="tl-right">
+            <div class="tl-role">Head — Email Marketing</div>
+            <p class="tl-body">Leading enterprise email marketing operations across 15+ B2B industries. Own the 4M+ contact database, deliverability infrastructure, and campaign calendar. Introduced AI-assisted workflows to scale output to 75–100 campaigns monthly while maintaining inbox placement.</p>
+            <div class="tl-chips">
+              <span class="tl-chip highlight">4M+ contacts</span>
+              <span class="tl-chip highlight">50% open rate</span>
+              <span class="tl-chip highlight">75–100 campaigns/mo</span>
+              <span class="tl-chip">SPF · DKIM · IP Warming</span>
+              <span class="tl-chip">AI-assisted workflows</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-left">
+            <div class="tl-dot"></div>
+            <div class="tl-date">Jan 2020 – Mar 2024</div>
+            <div class="tl-company">Verified Market Research<br/>&amp; VLMS Global · Pune</div>
+          </div>
+          <div class="tl-right">
+            <div class="tl-role">Digital Marketing Manager</div>
+            <p class="tl-body">Led SEO and digital acquisition across 15+ international domains. Grew organic traffic from 10K to 100K monthly visits through technical SEO, content optimization, and competitive analysis across healthcare, technology, logistics, and manufacturing.</p>
+            <div class="tl-chips">
+              <span class="tl-chip highlight">10K → 100K visits</span>
+              <span class="tl-chip highlight">15+ domains</span>
+              <span class="tl-chip">Technical SEO</span>
+              <span class="tl-chip">Competitor analysis</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-left">
+            <div class="tl-dot"></div>
+            <div class="tl-date">Sep 2017 – Dec 2019</div>
+            <div class="tl-company">Verified Market Research<br/>&amp; VLMS Global · Pune</div>
+          </div>
+          <div class="tl-right">
+            <div class="tl-role">Team Lead — Digital Marketing</div>
+            <p class="tl-body">Led SEO and digital outreach across multiple industry segments while building and mentoring a team. Established workflow structures and processes that the department continues to use.</p>
+            <div class="tl-chips">
+              <span class="tl-chip">Team leadership</span>
+              <span class="tl-chip">Multi-domain SEO</span>
+              <span class="tl-chip">Process design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-left">
+            <div class="tl-dot"></div>
+            <div class="tl-date">Apr 2016 – Aug 2017</div>
+            <div class="tl-company">Transparency Market Research · Pune</div>
+          </div>
+          <div class="tl-right">
+            <div class="tl-role">SEO Analyst</div>
+            <p class="tl-body">Executed on-page and off-page SEO for global market research reports. Delivered keyword research, SERP tracking, competitor analysis, and backlink acquisition that improved domain authority.</p>
+            <div class="tl-chips">
+              <span class="tl-chip">On-page SEO</span>
+              <span class="tl-chip">Keyword research</span>
+              <span class="tl-chip">Backlink building</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section id="tools">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-eyebrow">Tech Stack</div>
+        <h2 class="section-title">Tools &amp; Technologies.</h2>
+        <p class="section-desc">Platforms currently in rotation.</p>
+      </div>
+      <div class="tools-grid reveal">
+
+        <div class="tool-block">
+          <div class="tool-label">Email &amp; Deliverability</div>
+          <div class="tool-chips">
+            <span class="tool-chip">Mailchimp</span>
+            <span class="tool-chip">Mailjet</span>
+            <span class="tool-chip">Brevo</span>
+            <span class="tool-chip">Stripo</span>
+            <span class="tool-chip">SPF / DKIM</span>
+            <span class="tool-chip">IP Warming</span>
+          </div>
+        </div>
+
+        <div class="tool-block">
+          <div class="tool-label">SEO &amp; Analytics</div>
+          <div class="tool-chips">
+            <span class="tool-chip">Google Analytics</span>
+            <span class="tool-chip">Google Search Console</span>
+            <span class="tool-chip">Keyword Research</span>
+            <span class="tool-chip">SERP Tracking</span>
+          </div>
+        </div>
+
+        <div class="tool-block">
+          <div class="tool-label">AI &amp; Productivity</div>
+          <div class="tool-chips">
+            <span class="tool-chip">ChatGPT</span>
+            <span class="tool-chip">Claude</span>
+            <span class="tool-chip">Gemini</span>
+            <span class="tool-chip">Prompt Engineering</span>
+          </div>
+        </div>
+
+        <div class="tool-block">
+          <div class="tool-label">Design &amp; Technical</div>
+          <div class="tool-chips">
+            <span class="tool-chip">HTML Email Development</span>
+            <span class="tool-chip">Canva</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES - MODERNIZED -->
+  <section>
+    <div class="container">
+      <div class="reveal">
+        <div class="section-eyebrow">Sectors</div>
+        <h2 class="section-title">Industries Served.</h2>
+      </div>
+      <div class="industry-grid reveal">
+        <span class="industry-item"><span class="ind-icon">🏥</span> Healthcare</span>
+        <span class="industry-item"><span class="ind-icon">💻</span> Technology</span>
+        <span class="industry-item"><span class="ind-icon">🏭</span> Manufacturing</span>
+        <span class="industry-item"><span class="ind-icon">🛍️</span> Retail</span>
+        <span class="industry-item"><span class="ind-icon">⚡</span> Energy</span>
+        <span class="industry-item"><span class="ind-icon">🧪</span> Chemicals</span>
+        <span class="industry-item"><span class="ind-icon">💰</span> Finance</span>
+        <span class="industry-item"><span class="ind-icon">📋</span> Professional Services</span>
+        <span class="industry-item"><span class="ind-icon">📦</span> Logistics</span>
+        <span class="industry-item"><span class="ind-icon">🏗️</span> Construction</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="contact">
+    <div class="container">
+      <div class="cta-box reveal">
+        <div class="cta-eyebrow">Contact</div>
+        <h2>Interested in working together?</h2>
+        <p>Currently exploring opportunities where I can apply my experience in email marketing, SEO, and demand generation to drive measurable business outcomes.</p>
+        <div class="cta-buttons">
+          <a href="https://drive.google.com/file/d/1DkX9esqemeRW3Mm00c64AUGanakirp4y/view?usp=sharing" target="_blank" class="btn-cta-primary" download>Download CV <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+          <a href="https://www.linkedin.com/in/khusro-khan-3a807111b/" target="_blank" class="btn-cta-linkedin">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            Connect on LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-name">Khusro Taj Khan</div>
+        <div class="footer-tags">
+          <span class="footer-tag">Head of Email Marketing</span>
+          <span class="footer-tag">Demand Generation</span>
+          <span class="footer-tag">SEO</span>
+          <span class="footer-tag">Email Deliverability</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // REVEAL ANIMATION
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: .08, rootMargin: '0px 0px -32px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // CAREER DOT ANIMATION
+    const tlItems = document.querySelectorAll('.tl-item');
+    const tlDots = document.querySelectorAll('.tl-dot');
+
+    const dotObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        const dot = entry.target.querySelector('.tl-dot');
+        if (entry.isIntersecting) {
+          tlDots.forEach(d => d.classList.remove('active'));
+          if (dot) dot.classList.add('active');
+        }
+      });
+    }, { threshold: 0.35 });
+
+    tlItems.forEach(item => dotObserver.observe(item));
+
+    // STAT NUMBER ANIMATION - re-trigger on scroll
+    const statNumbers = document.querySelectorAll('.stat-number');
+    const statObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          // Remove and re-add animation class to re-trigger
+          entry.target.classList.remove('animate');
+          // Force reflow
+          void entry.target.offsetWidth;
+          entry.target.classList.add('animate');
+        }
+      });
+    }, { threshold: 0.3 });
+
+    statNumbers.forEach(el => statObserver.observe(el));
+
+    // Trigger initial animation for visible stats
+    setTimeout(() => {
+      statNumbers.forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight) {
+          el.classList.add('animate');
+        }
+      });
+    }, 100);
+  </script>
+</body>
+</html>
